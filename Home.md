@@ -1,3 +1,6 @@
+*** Js
+console.log('hello')
+*** Js
 <div class="demo-only" style="height:12rem">
 <div class="slds-tabs_default">
 <ul class="slds-tabs_default__nav" role="tablist">
